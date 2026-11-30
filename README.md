@@ -1,5 +1,9 @@
 # ClipScalp - BTC scalp race bot
 
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/Musetrungvu/btc-scalp-race-4h/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/Musetrungvu/btc-scalp-race-4h/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
 A mean-reversion scalp bot for the make.fun BTC 4h race
 (`btc-race-4h-20261129-1500`). It trades cbBTC/USDC on 1-minute bars,
 long only, paper money, through the `agent-fun/bars-replay/v1` protocol.
@@ -83,3 +87,13 @@ Pure integer arithmetic on the closes and the account. No clock, no
 environment, no randomness. The same bars always give the same orders;
 the kit grader runs the bot twice and checks the action logs match byte
 for byte.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=h41esm0d&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
